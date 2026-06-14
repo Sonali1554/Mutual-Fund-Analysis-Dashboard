@@ -88,11 +88,11 @@ Mutual-Fund-Analysis-Dashboard/
 
 ### 👩‍💻 Author
 
-Hardik Mishra
+Sonali Kumari
 
 📍 Data Analytics Enthusiast
 
-🔗 [Portfolio](https://github.com/Hardikmishra007) | [LinkedIn](www.linkedin.com/in/hardikmishra007) 
+
 
 📜 License
 
